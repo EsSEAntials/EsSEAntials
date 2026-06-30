@@ -6,7 +6,7 @@ const items = [
     { name: "KARCE KC-5991", stock: 10, category: "calculators", type: "calc", img: "karce.png" },
     
     // TODO: add real images for rulers later
-    { name: "Standard T-Square (_\")", stock: 0, category: "drafting", type: "draft", img: "tsquare.png" },
+    { name: "Standard T-Square (24\")", stock: 0, category: "drafting", type: "draft", img: "tsquare.png" },
     { name: "__x__ Triangle Ruler", stock: 0, category: "drafting", type: "draft", img: "" },
     { name: "__x__ Triangle Ruler", stock: 0, category: "drafting", type: "draft", img: "" }
 ];
